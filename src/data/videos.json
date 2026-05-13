@@ -55,6 +55,166 @@
       "url": "https://www.youtube.com/results?search_query=active+recall+study+method",
       "source": "YouTube",
       "durationMinutes": 3
+    },
+    {
+      "id": "emotional-regulation-1",
+      "skillId": "emotional-regulation",
+      "title": "Emotional Regulation in Daily Life",
+      "url": "https://www.youtube.com/results?search_query=emotional+regulation+techniques",
+      "source": "YouTube",
+      "durationMinutes": 4
+    },
+    {
+      "id": "emotional-regulation-2",
+      "skillId": "emotional-regulation",
+      "title": "Pause Before Reacting",
+      "url": "https://www.youtube.com/results?search_query=pause+before+responding+communication",
+      "source": "YouTube",
+      "durationMinutes": 3
+    },
+    {
+      "id": "physical-vitality-1",
+      "skillId": "physical-vitality",
+      "title": "Beginner Pushup Form",
+      "url": "https://www.youtube.com/results?search_query=beginner+pushup+form",
+      "source": "YouTube",
+      "durationMinutes": 3
+    },
+    {
+      "id": "physical-vitality-2",
+      "skillId": "physical-vitality",
+      "title": "Tiny Daily Fitness Habit",
+      "url": "https://www.youtube.com/results?search_query=small+daily+exercise+habit",
+      "source": "YouTube",
+      "durationMinutes": 4
+    },
+    {
+      "id": "financial-literacy-1",
+      "skillId": "financial-literacy",
+      "title": "Personal Finance Basics",
+      "url": "https://www.youtube.com/results?search_query=personal+finance+basics+for+beginners",
+      "source": "YouTube",
+      "durationMinutes": 5
+    },
+    {
+      "id": "financial-literacy-2",
+      "skillId": "financial-literacy",
+      "title": "Track Spending in 5 Minutes",
+      "url": "https://www.youtube.com/results?search_query=how+to+track+expenses+quickly",
+      "source": "YouTube",
+      "durationMinutes": 4
+    },
+    {
+      "id": "active-listening-1",
+      "skillId": "active-listening",
+      "title": "How to Practice Active Listening",
+      "url": "https://www.youtube.com/results?search_query=active+listening+skills",
+      "source": "YouTube",
+      "durationMinutes": 4
+    },
+    {
+      "id": "active-listening-2",
+      "skillId": "active-listening",
+      "title": "Listen Better in Conversations",
+      "url": "https://www.youtube.com/results?search_query=improve+listening+in+conversations",
+      "source": "YouTube",
+      "durationMinutes": 3
+    },
+    {
+      "id": "leadership-decisiveness-1",
+      "skillId": "leadership-decisiveness",
+      "title": "Decision Making for Leaders",
+      "url": "https://www.youtube.com/results?search_query=leadership+decision+making",
+      "source": "YouTube",
+      "durationMinutes": 5
+    },
+    {
+      "id": "leadership-decisiveness-2",
+      "skillId": "leadership-decisiveness",
+      "title": "Make Better Decisions Faster",
+      "url": "https://www.youtube.com/results?search_query=how+to+make+faster+decisions",
+      "source": "YouTube",
+      "durationMinutes": 4
+    },
+    {
+      "id": "mental-clarity-1",
+      "skillId": "mental-clarity",
+      "title": "Deep Focus for Beginners",
+      "url": "https://www.youtube.com/results?search_query=deep+focus+techniques",
+      "source": "YouTube",
+      "durationMinutes": 4
+    },
+    {
+      "id": "mental-clarity-2",
+      "skillId": "mental-clarity",
+      "title": "Beat Distractions Quickly",
+      "url": "https://www.youtube.com/results?search_query=how+to+avoid+distractions+while+studying",
+      "source": "YouTube",
+      "durationMinutes": 5
+    },
+    {
+      "id": "domestic-skills-1",
+      "skillId": "domestic-skills",
+      "title": "Basic Home Repair Tips",
+      "url": "https://www.youtube.com/results?search_query=basic+home+repair+tips",
+      "source": "YouTube",
+      "durationMinutes": 4
+    },
+    {
+      "id": "domestic-skills-2",
+      "skillId": "domestic-skills",
+      "title": "Simple Household Fixes",
+      "url": "https://www.youtube.com/results?search_query=simple+household+fixes",
+      "source": "YouTube",
+      "durationMinutes": 3
+    },
+    {
+      "id": "social-confidence-1",
+      "skillId": "social-confidence",
+      "title": "Build Social Confidence",
+      "url": "https://www.youtube.com/results?search_query=build+social+confidence",
+      "source": "YouTube",
+      "durationMinutes": 4
+    },
+    {
+      "id": "social-confidence-2",
+      "skillId": "social-confidence",
+      "title": "Body Language and Presence",
+      "url": "https://www.youtube.com/results?search_query=body+language+confidence",
+      "source": "YouTube",
+      "durationMinutes": 5
+    },
+    {
+      "id": "spiritual-grounding-1",
+      "skillId": "spiritual-grounding",
+      "title": "Daily Spiritual Habits",
+      "url": "https://www.youtube.com/results?search_query=daily+spiritual+habits",
+      "source": "YouTube",
+      "durationMinutes": 4
+    },
+    {
+      "id": "spiritual-grounding-2",
+      "skillId": "spiritual-grounding",
+      "title": "Living with Purpose and Values",
+      "url": "https://www.youtube.com/results?search_query=living+with+purpose+and+values",
+      "source": "YouTube",
+      "durationMinutes": 5
+    },
+    {
+      "id": "technical-craft-1",
+      "skillId": "technical-craft",
+      "title": "How to Improve as a Developer Daily",
+      "url": "https://www.youtube.com/results?search_query=how+to+improve+as+a+developer+daily",
+      "source": "YouTube",
+      "durationMinutes": 5
+    },
+    {
+      "id": "technical-craft-2",
+      "skillId": "technical-craft",
+      "title": "Web Design Practice Routine",
+      "url": "https://www.youtube.com/results?search_query=web+design+practice+routine",
+      "source": "YouTube",
+      "durationMinutes": 4
     }
   ]
 }
