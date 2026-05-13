@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "user": {
+    "name": "Henry",
+    "startDate": "2026-05-13"
+  },
+  "focus": {
+    "activeSkillIds": ["spelling", "pronunciation", "communication"],
+    "startedAt": "2026-05-13"
+  },
+  "dailyLogs": [],
+  "monthlyReviews": [],
+  "settings": {
+    "defaultFocusCount": 3,
+    "showKaizenPrompt": true
+  }
+}

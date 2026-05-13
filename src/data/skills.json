@@ -1,0 +1,56 @@
+{
+  "skills": [
+    {
+      "id": "spelling",
+      "name": "Spelling and Writing",
+      "category": ["8-core", "intellectual"],
+      "description": "Build spelling confidence and clearer writing with tiny daily reps.",
+      "dailyAction": "Pick one tricky word and write it 3 times, then use it in one sentence.",
+      "durationMinutes": 3,
+      "weeklyPractice": "Write one short paragraph and circle any words you misspelled.",
+      "smallReward": "Say: Good job, I learned one word today.",
+      "kaizenQuestion": "What one word can I spell better today?",
+      "difficulty": 1,
+      "videos": ["spelling-1", "spelling-2"]
+    },
+    {
+      "id": "pronunciation",
+      "name": "Pronunciation and Speaking",
+      "category": ["8-core", "social"],
+      "description": "Improve clarity and confidence by practicing one word at a time.",
+      "dailyAction": "Look up one word pronunciation and say it out loud 3 times.",
+      "durationMinutes": 3,
+      "weeklyPractice": "Read one paragraph aloud and listen for clarity.",
+      "smallReward": "Give yourself one short compliment for effort.",
+      "kaizenQuestion": "Which one word do I avoid saying?",
+      "difficulty": 1,
+      "videos": ["pronunciation-1", "pronunciation-2"]
+    },
+    {
+      "id": "communication",
+      "name": "Communication and Intonation",
+      "category": ["8-core", "social"],
+      "description": "Practice tone and warmth in daily conversation.",
+      "dailyAction": "Before first greeting, smile gently and speak one sentence with a warm tone.",
+      "durationMinutes": 2,
+      "weeklyPractice": "Practice a 60-second self-introduction and vary pitch naturally.",
+      "smallReward": "Acknowledge one conversation done better than yesterday.",
+      "kaizenQuestion": "How can I make my next hello 1% warmer?",
+      "difficulty": 1,
+      "videos": ["communication-1", "communication-2"]
+    },
+    {
+      "id": "memory",
+      "name": "Remembering What You Study",
+      "category": ["8-core", "intellectual"],
+      "description": "Improve recall with tiny retrieval practices.",
+      "dailyAction": "After reading, close the page and say one key idea from memory.",
+      "durationMinutes": 2,
+      "weeklyPractice": "Make a 3-bullet recap from one study session.",
+      "smallReward": "Mark one memory win in your notes.",
+      "kaizenQuestion": "What is one thing I can recall right now?",
+      "difficulty": 1,
+      "videos": ["memory-1"]
+    }
+  ]
+}

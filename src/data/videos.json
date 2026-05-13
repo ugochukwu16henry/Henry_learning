@@ -1,0 +1,60 @@
+{
+  "videos": [
+    {
+      "id": "spelling-1",
+      "skillId": "spelling",
+      "title": "Spelling Tips in 2 Minutes",
+      "url": "https://www.youtube.com/results?search_query=quick+spelling+tips",
+      "source": "YouTube",
+      "durationMinutes": 2
+    },
+    {
+      "id": "spelling-2",
+      "skillId": "spelling",
+      "title": "How to Learn New Vocabulary Daily",
+      "url": "https://www.youtube.com/results?search_query=vocabulary+daily+practice",
+      "source": "YouTube",
+      "durationMinutes": 4
+    },
+    {
+      "id": "pronunciation-1",
+      "skillId": "pronunciation",
+      "title": "English Pronunciation Practice",
+      "url": "https://www.youtube.com/results?search_query=english+pronunciation+practice+short",
+      "source": "YouTube",
+      "durationMinutes": 3
+    },
+    {
+      "id": "pronunciation-2",
+      "skillId": "pronunciation",
+      "title": "Say Difficult Words Clearly",
+      "url": "https://www.youtube.com/results?search_query=how+to+pronounce+difficult+words",
+      "source": "YouTube",
+      "durationMinutes": 3
+    },
+    {
+      "id": "communication-1",
+      "skillId": "communication",
+      "title": "Speaking with Better Intonation",
+      "url": "https://www.youtube.com/results?search_query=improve+intonation+speaking",
+      "source": "YouTube",
+      "durationMinutes": 4
+    },
+    {
+      "id": "communication-2",
+      "skillId": "communication",
+      "title": "Warm and Confident Communication",
+      "url": "https://www.youtube.com/results?search_query=warm+confident+communication+skills",
+      "source": "YouTube",
+      "durationMinutes": 5
+    },
+    {
+      "id": "memory-1",
+      "skillId": "memory",
+      "title": "Active Recall in 3 Minutes",
+      "url": "https://www.youtube.com/results?search_query=active+recall+study+method",
+      "source": "YouTube",
+      "durationMinutes": 3
+    }
+  ]
+}
