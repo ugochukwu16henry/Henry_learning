@@ -7,7 +7,14 @@ import HomePage from "./pages/Home";
 import SkillsPage from "./pages/Skills";
 import ProgressPage from "./pages/Progress";
 import SettingsPage from "./pages/Settings";
+import MonthlyReviewModal from "./components/MonthlyReviewModal";
 import { loadUserData, saveUserData } from "./utils/storage";
+import {
+  dismissMonthlyReview,
+  shouldPromptMonthlyReview,
+  submitMonthlyReview,
+  suggestNextFocusSkillIds
+} from "./utils/progress";
 
 const NAV_ITEMS = [
   { to: "/", label: "Home" },
@@ -34,6 +41,24 @@ export default function App() {
     }
     return map;
   }, []);
+
+  const showMonthlyReview = useMemo(
+    () => shouldPromptMonthlyReview(userData),
+    [userData]
+  );
+
+  const suggestedFocus = useMemo(
+    () => suggestNextFocusSkillIds(userData, skillsData.skills, 3),
+    [userData]
+  );
+
+  const onSubmitMonthlyReview = (payload) => {
+    updateUserData((prev) => submitMonthlyReview(prev, payload));
+  };
+
+  const onSnoozeMonthlyReview = () => {
+    updateUserData((prev) => dismissMonthlyReview(prev));
+  };
 
   return (
     <div className="app-shell">
@@ -102,6 +127,15 @@ export default function App() {
           />
         </Routes>
       </main>
+
+      {showMonthlyReview ? (
+        <MonthlyReviewModal
+          skills={skillsData.skills}
+          suggestedFocus={suggestedFocus}
+          onSubmit={onSubmitMonthlyReview}
+          onSnooze={onSnoozeMonthlyReview}
+        />
+      ) : null}
     </div>
   );
 }

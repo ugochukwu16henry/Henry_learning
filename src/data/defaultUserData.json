@@ -12,6 +12,8 @@
   "monthlyReviews": [],
   "settings": {
     "defaultFocusCount": 3,
-    "showKaizenPrompt": true
+    "showKaizenPrompt": true,
+    "dismissedReviewMonth": "",
+    "lastReviewedMonth": ""
   }
 }

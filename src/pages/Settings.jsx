@@ -1,11 +1,23 @@
 import { useState } from "react";
 import defaultUserData from "../data/defaultUserData.json";
 import { exportUserData, importUserData, resetUserData } from "../utils/storage";
+import { suggestNextFocusSkillIds } from "../utils/progress";
 
 export default function SettingsPage({ skills, userData, onUpdateUserData }) {
   const [message, setMessage] = useState("");
 
   const active = new Set(userData.focus.activeSkillIds || []);
+  const suggested = suggestNextFocusSkillIds(userData, skills, 3);
+  const skillNameMap = new Map(skills.map((skill) => [skill.id, skill.name]));
+
+  const applySuggestedFocus = () => {
+    onUpdateUserData((prev) => {
+      const next = structuredClone(prev);
+      next.focus.activeSkillIds = suggested;
+      return next;
+    });
+    setMessage("Suggested focus applied.");
+  };
 
   const toggleFocusSkill = (skillId) => {
     onUpdateUserData((prev) => {
@@ -72,6 +84,9 @@ export default function SettingsPage({ skills, userData, onUpdateUserData }) {
       </div>
 
       <div className="row" style={{ marginTop: "1rem" }}>
+        <button className="secondary" onClick={applySuggestedFocus}>
+          Apply Suggested Focus
+        </button>
         <button className="secondary" onClick={enforceThreeFocus}>
           Enforce 3 Focus Skills
         </button>
@@ -82,6 +97,10 @@ export default function SettingsPage({ skills, userData, onUpdateUserData }) {
         </label>
         <button onClick={onReset}>Reset to Defaults</button>
       </div>
+
+      <p className="small" style={{ marginTop: "0.8rem" }}>
+        Suggested next focus: {suggested.map((id) => skillNameMap.get(id) || id).join(", ") || "No suggestion yet"}
+      </p>
 
       {message ? <p className="small" style={{ marginTop: "0.8rem" }}>{message}</p> : null}
     </section>
